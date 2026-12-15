@@ -13,6 +13,10 @@ How this file is used by the compiler (`compile.py --release`):
 To cut a release: add a new `## vX.Y.Z` section at the top with its bullets,
 then run `python3 compile.py --release`.
 
+## v1.13.0
+- Quick and dirty update with some fixes and to add December 
+- Remember only pre-selected map packs are currently up to date.
+
 ## v1.12.1
 - Remember to vote for the default LCT table theme!
 - Added properly scanned Armageddon ruins thanks to Seaborne and Battlemaster.

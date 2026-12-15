@@ -28,7 +28,6 @@ activeCreators = {}     -- { [creatorId] = true }
 DEFAULT_ENABLED_CREATORS = {
     "lct_ice_colony",
     "lct_mars_base",
-    "t5s2",
     "battlemaster_armageddon_ruins",
     "battlemaster_imperia_fancy",
 }

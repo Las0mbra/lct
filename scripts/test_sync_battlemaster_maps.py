@@ -238,42 +238,47 @@ class BattlemasterReconstructionTest(unittest.TestCase):
         self.assertEqual(result.objects, [json.loads(entry) for entry in entries])
 
     def test_terrain_assets_match_live_battlemaster_two_state_capture(self):
-        """Golden data verified against Legacy/qq2.json, a live TTS capture of
-        Battlemaster's own spawner output (every piece tagged
-        GMNotes="BattlemasterSpawned"). All 16 footprint plates in that capture,
-        across all 5 known shapes, were rugged-as-default/smooth-as-state-2 with
-        these exact asset URLs -- confirming the battlemaster-two-state profile
-        matches what Battlemaster actually ships, not just this repo's guess.
-        Legacy/ is not tracked in git, so the pairs are pinned here rather than
-        read from that file at test time.
+        """The rugged-as-default/smooth-as-state-2 ordering was verified against
+        Legacy/qq2.json, a live TTS capture of Battlemaster's own spawner output
+        (every piece tagged GMNotes="BattlemasterSpawned", all 5 shapes).
+
+        The URLs are Battlemaster's self-hosted plate bundles, which replaced the
+        Steam Cloud uploads in that older capture (the move fixed baseplate
+        collisions). The public API does not deliver these URLs, so they are
+        pinned here; a Steam Cloud URL reappearing is a regression.
         """
         verified_pairs = {
             "big-rect": (
-                "https://steamusercontent-a.akamaihd.net/ugc/17340806108804505934/4B46C3DBA9709342C6038E6C339E9183773F7F4F/",
-                "https://steamusercontent-a.akamaihd.net/ugc/18109999757297310215/5DB2EDC94302F2260A40CDE398054AB73C583B2D/",
+                "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-04-bigrect-rugged.unity3d",
+                "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-04-bigrect-smooth.unity3d",
             ),
             "long-line": (
-                "https://steamusercontent-a.akamaihd.net/ugc/14084050877596722482/ED735D1BA2BA036645A039BBE2884DC6097D52FF/",
-                "https://steamusercontent-a.akamaihd.net/ugc/12173066766016705494/E81DD809081B33CC73B332024FC1D4672A2EE2BC/",
+                "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-03-longline-rugged.unity3d",
+                "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-03-longline-smooth.unity3d",
             ),
             "short-line": (
-                "https://steamusercontent-a.akamaihd.net/ugc/15633617285222415204/5306AA649D2877AFEF7FEBDFCE3052F6E9977E98/",
-                "https://steamusercontent-a.akamaihd.net/ugc/16079218023307560393/A11A66EA4B73E650059F86573FCA12C91492E2B0/",
+                "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-01-shortline-rugged.unity3d",
+                "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-01-shortline-smooth.unity3d",
             ),
             "small-rect": (
-                "https://steamusercontent-a.akamaihd.net/ugc/12322865955445680032/0919B948C303AE084AD0661B3EDE36FCCBF28FCF/",
-                "https://steamusercontent-a.akamaihd.net/ugc/16918139172926584908/8C6BC64D270CD20FEEA73D40FBD80633CC72A532/",
+                "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-02-smallrect-rugged.unity3d",
+                "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-02-smallrect-smooth.unity3d",
             ),
             "triangle": (
-                "https://steamusercontent-a.akamaihd.net/ugc/13344184635215212518/9E3478CBEB46A6B7D03864CCC680D7E37F14B660/",
-                "https://steamusercontent-a.akamaihd.net/ugc/10828923269080544043/F6E563E60C9A956892D734DEA30B43B38BB83B50/",
+                "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-05-triangle-rugged.unity3d",
+                "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-05-triangle-smooth.unity3d",
             ),
         }
         self.assertEqual({asset["id"] for asset in reconstruct.TERRAIN_ASSETS}, set(verified_pairs))
         for asset in reconstruct.TERRAIN_ASSETS:
             rugged, smooth = verified_pairs[asset["id"]]
-            self.assertEqual(rugged, asset["rugged"], f"{asset['id']} rugged URL diverged from the verified capture")
-            self.assertEqual(smooth, asset["smooth"], f"{asset['id']} smooth URL diverged from the verified capture")
+            self.assertEqual(rugged, asset["rugged"], f"{asset['id']} rugged URL diverged from the pinned Battlemaster bundle")
+            self.assertEqual(smooth, asset["smooth"], f"{asset['id']} smooth URL diverged from the pinned Battlemaster bundle")
+            for style in ("rugged", "smooth"):
+                self.assertEqual(
+                    f"{reconstruct.TERRAIN_PLATE_BUNDLE_BASE_URL}battlemaster-{asset['plate']}-{style}.unity3d",
+                    asset[style],
+                )
 
 
 class BattlemasterSyncTest(unittest.TestCase):
@@ -281,6 +286,48 @@ class BattlemasterSyncTest(unittest.TestCase):
         parser = sync.build_parser()
         args = parser.parse_args(list(arguments))
         return sync._selected_pack_keys(args, parser)
+
+    def test_upstream_skips_refuse_unless_explicitly_accepted(self):
+        response = {"skippedRuins": ["BigRect EF L 07", "BigRect EF L 07"]}
+        with self.assertRaises(sync.SyncError):
+            sync._check_no_upstream_skips(response, "skippedRuins", "layout payload x")
+        accepted = []
+        with contextlib.redirect_stdout(io.StringIO()):
+            sync._check_no_upstream_skips(response, "skippedRuins", "layout payload x", accepted)
+        self.assertEqual([{"label": "layout payload x", "field": "skippedRuins", "items": response["skippedRuins"]}], accepted)
+        self.assertTrue(self._parse_args("--bttf", "--allow-skipped-ruins").allow_skipped_ruins)
+
+    def test_with_deployment_swaps_only_the_trailing_deployment(self):
+        self.assertEqual("TnH vs TnH 2 - Search and Destroy", sync._with_deployment("TnH vs TnH 2 - Dawn of War ", "Search and Destroy"))
+
+    def test_placeholder_layout_art_copies_slot_art_under_new_name(self):
+        back = "https://example.invalid/back.png"
+        old_card = {
+            "GUID": "aaaaaa", "Name": "Card", "Nickname": "TnH vs TnH 2 - Dawn of War ", "CardID": 200100,
+            "CustomDeck": {"2001": {"FaceURL": "https://example.invalid/old.png", "BackURL": back,
+                                    "NumWidth": 1, "NumHeight": 1, "BackIsHidden": True, "UniqueBack": False, "Type": 0}},
+        }
+        deck = {"GUID": sync.LAYOUT_ART_DECK_GUID, "Name": "Deck", "DeckIDs": [200100],
+                "CustomDeck": copy.deepcopy(old_card["CustomDeck"]), "ContainedObjects": [old_card]}
+        target = {"ObjectStates": [deck]}
+        added = sync._add_placeholder_layout_art(
+            target,
+            {"TnH vs TnH 2 - Search and Destroy": ("https://example.invalid/new.webp", "TnH vs TnH 2 - Dawn of War")},
+            {"aaaaaa"}, {"2001"},
+        )
+        self.assertEqual(["TnH vs TnH 2 - Search and Destroy"], added)
+        self.assertEqual(2, len(deck["ContainedObjects"]))
+        new_card = deck["ContainedObjects"][1]
+        self.assertEqual("TnH vs TnH 2 - Search and Destroy", new_card["Nickname"])
+        self.assertNotEqual("aaaaaa", new_card["GUID"])
+        face = new_card["CustomDeck"][str(new_card["CardID"] // 100)]
+        self.assertEqual(("https://example.invalid/new.webp", back), (face["FaceURL"], face["BackURL"]))
+        self.assertEqual([200100, new_card["CardID"]], deck["DeckIDs"])
+        self.assertIn(str(new_card["CardID"] // 100), deck["CustomDeck"])
+        self.assertEqual("TnH vs TnH 2 - Dawn of War ", old_card["Nickname"])
+
+    def _parse_args(self, *arguments):
+        return sync.build_parser().parse_args(list(arguments))
 
     def test_all_selector_includes_every_configured_pack(self):
         self.assertEqual(tuple(sync.PACKS), self._parse_selection("--all"))

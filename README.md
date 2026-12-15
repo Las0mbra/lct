@@ -127,6 +127,12 @@ python3 scripts/sync_battlemaster_maps.py --all \
     --snapshot-in /tmp/lct-battlemaster.json --write
 ```
 
+If the API itself reports `skippedRuins` for a layout (ruins its export could
+not resolve), the fetch is refused. `--allow-skipped-ruins` accepts those
+layouts without the missing ruins; the accepted skips are printed and recorded
+in the snapshot as `acceptedUpstreamSkips`, so re-fetch without the flag once
+Battlemaster has fixed them.
+
 Before any source write, the updater requires complete 15-pair slot sets,
 matching catalog/payload identities, zero skipped terrain parts, valid
 deployment/layout-art mappings, unique identities, and a clean full-map

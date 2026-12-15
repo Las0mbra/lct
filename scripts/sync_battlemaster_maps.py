@@ -29,7 +29,7 @@ import tempfile
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable
@@ -56,6 +56,7 @@ SNAPSHOT_SCHEMA_VERSION = 1
 EXPECTED_PAIR_COUNT = 15
 EXPECTED_LAYOUTS_PER_PACK = 45
 GUID_RE = re.compile(r"^[0-9a-f]{6}$")
+LAYOUT_ART_DECK_GUID = "fb4b5d"
 
 
 class SyncError(RuntimeError):
@@ -183,6 +184,8 @@ class InstallPlan:
     terrain_objects: int
     target_bytes: bytes
     manifest_bytes: bytes
+    renamed_layouts: dict[str, str] = field(default_factory=dict)
+    added_layout_art: list[str] = field(default_factory=list)
 
 
 def _canonical_json(value: Any) -> bytes:
@@ -315,14 +318,26 @@ def _check_declared_count(response: dict[str, Any], field: str, actual: int, lab
         raise SyncError(f"{label} declares {field}={declared_count}, but contains {actual}")
 
 
-def _check_no_upstream_skips(response: dict[str, Any], field: str, label: str) -> None:
+def _check_no_upstream_skips(
+    response: dict[str, Any],
+    field: str,
+    label: str,
+    accepted: list[dict[str, Any]] | None = None,
+) -> None:
+    """Refuse lossy upstream data; with `accepted`, record and warn instead."""
     skipped = response.get(field)
     if skipped in (None, 0, False, ""):
         return
     if isinstance(skipped, (list, dict)) and not skipped:
         return
     count = len(skipped) if isinstance(skipped, (list, dict)) else skipped
-    raise SyncError(f"{label} reports {count} item(s) in {field}; refusing a lossy snapshot")
+    if accepted is None:
+        raise SyncError(
+            f"{label} reports {count} item(s) in {field}; refusing a lossy snapshot "
+            "(--allow-skipped-ruins accepts skipped layout ruins)"
+        )
+    accepted.append({"label": label, "field": field, "items": skipped})
+    print(f"  WARNING: {label} reports {count} item(s) in {field}: {skipped}", flush=True)
 
 
 def fetch_snapshot(
@@ -332,8 +347,10 @@ def fetch_snapshot(
     api_base: str,
     timeout: float,
     workers: int,
+    allow_skipped_ruins: bool = False,
 ) -> dict[str, Any]:
     client = HttpClient(timeout=timeout)
+    accepted_skips: list[dict[str, Any]] | None = [] if allow_skipped_ruins else None
     print("Fetching Battlemaster manifest (community themes included)...", flush=True)
     manifest = client.get_json(
         _url(api_base, "/v1/public/tts/sync-manifest", owner=OWNER, approvedOnly="false"),
@@ -460,7 +477,7 @@ def fetch_snapshot(
             if not isinstance(lite_payload, dict) or not isinstance(lite_payload.get("i"), list):
                 raise SyncError(f"layout payload {pair} slot {slot} did not contain litePayload.i[]")
             _check_declared_count(response, "instanceCount", len(lite_payload["i"]), f"layout payload {pair} slot {slot}")
-            _check_no_upstream_skips(response, "skippedRuins", f"layout payload {pair} slot {slot}")
+            _check_no_upstream_skips(response, "skippedRuins", f"layout payload {pair} slot {slot}", accepted_skips)
             response_layout = response.get("layout") if isinstance(response.get("layout"), dict) else {}
             expected_layout_id = next(iter(required_payload_layouts[(pair, slot)]))
             response_layout_id = str(response_layout.get("id") or lite_payload.get("id") or "")
@@ -502,6 +519,9 @@ def fetch_snapshot(
         "themes": snapshot_themes,
         "layoutPayloads": payload_responses,
     }
+    if accepted_skips:
+        # Kept in the snapshot so an accepted lossy fetch stays auditable on --snapshot-in.
+        snapshot["acceptedUpstreamSkips"] = sorted(accepted_skips, key=lambda item: item["label"])
     validate_snapshot(snapshot, pack_keys, expected_pairs)
     return snapshot
 
@@ -827,11 +847,67 @@ def _validate_footprint_contract(
                 raise SyncError(f"{label} footprint {index} state {state_key} objective tags differ from state 1")
 
 
+def _with_deployment(logical_name: str, deployment_name: str) -> str:
+    """Swap the trailing deployment of a logical map name ("TnH vs TnH 2 - X")."""
+    base = logical_name.strip().rsplit(" - ", 1)[0]
+    return f"{base} - {deployment_name}"
+
+
+def _add_placeholder_layout_art(
+    target: dict[str, Any],
+    missing: dict[str, tuple[str, str]],
+    used_card_guids: set[str],
+    used_deck_ids: set[str],
+) -> list[str]:
+    """Add one layout-art card per missing logical name to deck fb4b5d.
+
+    Each card copies the art card of the same matchup slot under its previous
+    name (kept for maps still using it) and takes the Battlemaster preview of
+    the new layout as a placeholder face until real layout art is uploaded.
+    """
+    deck = next(
+        (obj for obj in legacy.walk(target.get("ObjectStates") or []) if obj.get("GUID") == LAYOUT_ART_DECK_GUID),
+        None,
+    )
+    if not isinstance(deck, dict) or deck.get("Name") != "Deck":
+        raise SyncError(f"layout-art deck {LAYOUT_ART_DECK_GUID} is missing or not a Deck")
+    art_by_base = {}
+    for card in deck.get("ContainedObjects") or []:
+        nickname = str(card.get("Nickname") or "").strip()
+        art_by_base.setdefault(nickname.rsplit(" - ", 1)[0].casefold(), card)
+    added = []
+    for logical_name, (face_url, previous_name) in sorted(missing.items()):
+        template = art_by_base.get(logical_name.rsplit(" - ", 1)[0].casefold())
+        if template is None:
+            raise SyncError(f"no existing layout art for the matchup slot of {logical_name!r} to copy")
+        card = copy.deepcopy(template)
+        seed = f"layout-art|{logical_name}"
+        guid = legacy.stable_guid("card|" + seed, used_card_guids)
+        deck_id = legacy.stable_deck_id("deck|" + seed, used_deck_ids)
+        back_url = next(iter((template.get("CustomDeck") or {}).values()), {}).get("BackURL") or legacy.DEFAULT_BACK_URL
+        card.update({
+            "GUID": guid,
+            "Nickname": logical_name,
+            "Description": (
+                f"Placeholder art (Battlemaster preview); replaces {previous_name!r} "
+                "for the updated layout. Swap in the GW layout image."
+            ),
+            "CardID": deck_id * 100,
+            "CustomDeck": legacy.card_custom_deck(face_url, back_url, deck_id, 0),
+        })
+        deck["ContainedObjects"].append(card)
+        deck.setdefault("DeckIDs", []).append(deck_id * 100)
+        deck.setdefault("CustomDeck", {}).update(card["CustomDeck"])
+        added.append(logical_name)
+    return added
+
+
 def build_install_plan(
     snapshot: dict[str, Any],
     pack_keys: tuple[str, ...],
     *,
     allow_missing_layout_art: bool = False,
+    deployment_from_api: bool = False,
 ) -> InstallPlan:
     original_target = json.loads(TARGET_PATH.read_text(encoding="utf-8"))
     manifest_rows = legacy.load_manifest(MANIFEST_PATH)
@@ -920,6 +996,8 @@ def build_install_plan(
     planned_cards_by_bag: dict[str, list[tuple[str | None, dict[str, Any]]]] = {}
     changed_cards = changed_payloads = terrain_objects = reused_payloads = 0
     missing_art = []
+    renamed: dict[str, str] = {}
+    art_to_add: dict[str, tuple[str, str]] = {}
     seen_terrain_guids: set[str] = set()
 
     for record in records:
@@ -932,12 +1010,22 @@ def build_install_plan(
             deployment_name = legacy.DEPLOYMENT_NAMES[int(deployment_key)]
         except (KeyError, TypeError, ValueError) as exc:
             raise SyncError(f"{record.pair} slot {record.slot} has invalid deployment key {deployment_key!r}") from exc
-        if not logical_name.endswith(" - " + deployment_name):
-            raise SyncError(
-                f"{record.pair} slot {record.slot} API deployment is {deployment_name!r}, "
-                f"but the existing logical map is {logical_name!r}"
-            )
-        if logical_name.strip().casefold() not in layout_art:
+        if not logical_name.strip().endswith(" - " + deployment_name):
+            if not deployment_from_api:
+                raise SyncError(
+                    f"{record.pair} slot {record.slot} API deployment is {deployment_name!r}, "
+                    f"but the existing logical map is {logical_name!r} "
+                    "(--deployment-from-api renames it to the API deployment)"
+                )
+            previous_name = logical_name.strip()
+            logical_name = _with_deployment(previous_name, deployment_name)
+            renamed[previous_name] = logical_name
+            if logical_name.strip().casefold() not in layout_art:
+                art_to_add.setdefault(
+                    logical_name,
+                    (str(record.layout.get("previewUrl") or legacy.DEFAULT_FACE_URL), previous_name),
+                )
+        elif logical_name.strip().casefold() not in layout_art:
             missing_art.append(logical_name)
         card_guid, deck_id, old_card = identities[record.identity]
         result = reconstruction.reconstruct_objects(
@@ -1024,6 +1112,7 @@ def build_install_plan(
         )
     if missing_art:
         print(f"WARNING: {len(missing_art)} selected maps have no matching layout art.")
+    added_art = _add_placeholder_layout_art(target, art_to_add, used_card_guids, used_deck_ids)
 
     # Replace existing cards and rows in place.  A no-op refresh must not move a
     # creator block to the end of every source bag or reorder the manifest.
@@ -1101,6 +1190,8 @@ def build_install_plan(
         terrain_objects=terrain_objects,
         target_bytes=target_bytes,
         manifest_bytes=_manifest_bytes(final_rows),
+        renamed_layouts=renamed,
+        added_layout_art=added_art,
     )
 
 
@@ -1288,6 +1379,17 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--workers", type=int, default=6, help="Maximum concurrent public API requests.")
     parser.add_argument("--timeout", type=float, default=90, help="Timeout in seconds for each API request attempt.")
     parser.add_argument("--api-base", default=API_BASE, help="Battlemaster public API base URL.")
+    parser.add_argument(
+        "--allow-skipped-ruins", action="store_true",
+        help="Accept layout payloads whose API response reports skippedRuins (installs them without those ruins).",
+    )
+    parser.add_argument(
+        "--deployment-from-api", action="store_true",
+        help=(
+            "Rename selected cards whose API deployment differs from their current name, "
+            "adding placeholder layout art for the new names."
+        ),
+    )
     parser.add_argument("--allow-missing-layout-art", action="store_true", help="Permit maps without a matching static layout-art card.")
     parser.add_argument(
         "--skip-compile-test", action="store_true",
@@ -1323,7 +1425,13 @@ def main(argv: list[str] | None = None) -> int:
                 api_base=args.api_base,
                 timeout=args.timeout,
                 workers=args.workers,
+                allow_skipped_ruins=args.allow_skipped_ruins,
             )
+        accepted = snapshot.get("acceptedUpstreamSkips") or []
+        if accepted:
+            print(f"WARNING: snapshot accepts upstream skips in {len(accepted)} layout payload(s):")
+            for item in accepted:
+                print(f"  {item.get('label')}: {item.get('items')}")
         digest = snapshot_digest(snapshot)
         print(f"Snapshot content SHA-256: {digest}")
         if args.snapshot_out:
@@ -1335,7 +1443,13 @@ def main(argv: list[str] | None = None) -> int:
             snapshot,
             pack_keys,
             allow_missing_layout_art=args.allow_missing_layout_art,
+            deployment_from_api=args.deployment_from_api,
         )
+        for previous_name, new_name in sorted(plan.renamed_layouts.items()):
+            print(f"  rename: {previous_name}  ->  {new_name}")
+        if plan.renamed_layouts:
+            print(f"Renamed {len(plan.renamed_layouts)} layouts to their API deployment; "
+                  f"added {len(plan.added_layout_art)} placeholder layout-art cards to {LAYOUT_ART_DECK_GUID}.")
         print("Validating the complete prospective map inventory...", flush=True)
         _errors, warnings = validate_plan_with_project_validator(plan)
         print(

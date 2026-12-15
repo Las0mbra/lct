@@ -47,24 +47,24 @@ f1e22b,Disruption vs Priority Assets,b1073f,Dis vs PA 3 - Search and Destroy - T
 4409ba,Disruption vs Disruption,afd0ae,Dis vs Dis 1 - Crucible of Battle - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 4409ba,Disruption vs Disruption,99f29d,Dis vs Dis 2 - Tipping Point - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 4409ba,Disruption vs Disruption,9e4428,Dis vs Dis 3 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-f1e22b,Disruption vs Priority Assets,727ff9,Dis vs PA 1 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+f1e22b,Disruption vs Priority Assets,727ff9,Dis vs PA 1 - Search and Destroy - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 f1e22b,Disruption vs Priority Assets,1e15ec,Dis vs PA 2 - Tipping Point - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-f1e22b,Disruption vs Priority Assets,017775,Dis vs PA 3 - Search and Destroy - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+f1e22b,Disruption vs Priority Assets,017775,Dis vs PA 3 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 9ac38f,Purge the Foe vs Disruption,8edd32,PtF vs Dis 1 - Search and Destroy - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 9ac38f,Purge the Foe vs Disruption,654842,PtF vs Dis 2 - Tipping Point - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 9ac38f,Purge the Foe vs Disruption,f9fd85,PtF vs Dis 3 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 2c7cd1,Disruption vs Reconnaissance,fb6448,Dis vs Rec 1 - Tipping Point - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-2c7cd1,Disruption vs Reconnaissance,866582,Dis vs Rec 2 - Dawn of War - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-2c7cd1,Disruption vs Reconnaissance,cdf0b1,Dis vs Rec 3 - Search and Destroy - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-cfeba5,Take and Hold vs Disruption,ae4052,TnH vs Dis 1 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+2c7cd1,Disruption vs Reconnaissance,866582,Dis vs Rec 2 - Search and Destroy - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+2c7cd1,Disruption vs Reconnaissance,cdf0b1,Dis vs Rec 3 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+cfeba5,Take and Hold vs Disruption,ae4052,TnH vs Dis 1 - Hammer and Anvil - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 cfeba5,Take and Hold vs Disruption,13ef3b,TnH vs Dis 2 - Crucible of Battle - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-cfeba5,Take and Hold vs Disruption,037af4,TnH vs Dis 3 - Hammer and Anvil - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-7b5ba7,Priority Assets vs Priority Assets,869037,PA vs PA 1 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+cfeba5,Take and Hold vs Disruption,037af4,TnH vs Dis 3 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+7b5ba7,Priority Assets vs Priority Assets,869037,PA vs PA 1 - Tipping Point - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 7b5ba7,Priority Assets vs Priority Assets,ec2fb5,PA vs PA 2 - Crucible of Battle - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-7b5ba7,Priority Assets vs Priority Assets,14f173,PA vs PA 3 - Tipping Point - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-dc8738,Purge the Foe vs Priority Assets,d8ead0,PtF vs PA 1 - Dawn of War - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+7b5ba7,Priority Assets vs Priority Assets,14f173,PA vs PA 3 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+dc8738,Purge the Foe vs Priority Assets,d8ead0,PtF vs PA 1 - Hammer and Anvil - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 dc8738,Purge the Foe vs Priority Assets,d28134,PtF vs PA 2 - Search and Destroy - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-dc8738,Purge the Foe vs Priority Assets,679c56,PtF vs PA 3 - Hammer and Anvil - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+dc8738,Purge the Foe vs Priority Assets,679c56,PtF vs PA 3 - Dawn of War - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 32e34a,Priority Assets vs Reconnaissance,03c892,PA vs Rec 1 - Crucible of Battle - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 32e34a,Priority Assets vs Reconnaissance,810928,PA vs Rec 2 - Tipping Point - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 32e34a,Priority Assets vs Reconnaissance,1db010,PA vs Rec 3 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
@@ -75,41 +75,41 @@ eae80b,Take and Hold vs Priority Assets,81d573,TnH vs PA 3 - Dawn of War - Battl
 3ebbd6,Purge the Foe vs Purge the Foe,f5113e,PtF vs PtF 2 - Tipping Point - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 3ebbd6,Purge the Foe vs Purge the Foe,aae3f2,PtF vs PtF 3 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 a22c33,Purge the Foe vs Reconnaissance,e4913e,PtF vs Recon 1 - Hammer and Anvil - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-a22c33,Purge the Foe vs Reconnaissance,b45103,PtF vs Recon 2 - Dawn of War - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-a22c33,Purge the Foe vs Reconnaissance,032b9f,PtF vs Recon 3 - Crucible of Battle - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-1e6711,Take and Hold vs Purge the Foe,14d404,TnH vs PtF 1 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+a22c33,Purge the Foe vs Reconnaissance,b45103,PtF vs Recon 2 - Crucible of Battle - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+a22c33,Purge the Foe vs Reconnaissance,032b9f,PtF vs Recon 3 - Dawn of War - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+1e6711,Take and Hold vs Purge the Foe,14d404,TnH vs PtF 1 - Hammer and Anvil - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 1e6711,Take and Hold vs Purge the Foe,cfb5a3,TnH vs PtF 2 - Search and Destroy - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-1e6711,Take and Hold vs Purge the Foe,97f31d,TnH vs PtF 3 - Hammer and Anvil - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-793bc0,Reconnaissance vs Reconnaissance,ad40c2,Rec vs Rec 1 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+1e6711,Take and Hold vs Purge the Foe,97f31d,TnH vs PtF 3 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+793bc0,Reconnaissance vs Reconnaissance,ad40c2,Rec vs Rec 1 - Tipping Point - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 793bc0,Reconnaissance vs Reconnaissance,6d203f,Rec vs Rec 2 - Crucible of Battle - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-793bc0,Reconnaissance vs Reconnaissance,3305e3,Rec vs Rec 3 - Tipping Point - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+793bc0,Reconnaissance vs Reconnaissance,3305e3,Rec vs Rec 3 - Sweeping Engagement - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 109a6b,Take and Hold vs Reconnaissance,d152b4,TnH vs Rec 1 - Tipping Point - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-109a6b,Take and Hold vs Reconnaissance,41ba97,TnH vs Rec 2 - Dawn of War - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-109a6b,Take and Hold vs Reconnaissance,43d52e,TnH vs Rec 3 - Search and Destroy - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+109a6b,Take and Hold vs Reconnaissance,41ba97,TnH vs Rec 2 - Search and Destroy - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+109a6b,Take and Hold vs Reconnaissance,43d52e,TnH vs Rec 3 - Dawn of War - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 6e0d78,Take and Hold vs Take and Hold,bcce50,TnH vs TnH 1 - Tipping Point - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-6e0d78,Take and Hold vs Take and Hold,50c7d0,TnH vs TnH 2 - Dawn of War - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
-6e0d78,Take and Hold vs Take and Hold,8617fa,TnH vs TnH 3 - Search and Destroy - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+6e0d78,Take and Hold vs Take and Hold,50c7d0,TnH vs TnH 2 - Search and Destroy - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
+6e0d78,Take and Hold vs Take and Hold,8617fa,TnH vs TnH 3 - Dawn of War - Battlemaster - BTTF Ruins,map_crt_battlemaster_bttf_ruins,map_type_comp,Battlemaster - BTTF Ruins,true
 4409ba,Disruption vs Disruption,eacbac,Dis vs Dis 1 - Crucible of Battle - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 4409ba,Disruption vs Disruption,d690ad,Dis vs Dis 2 - Tipping Point - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 4409ba,Disruption vs Disruption,857b72,Dis vs Dis 3 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-f1e22b,Disruption vs Priority Assets,0f3d4a,Dis vs PA 1 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+f1e22b,Disruption vs Priority Assets,0f3d4a,Dis vs PA 1 - Search and Destroy - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 f1e22b,Disruption vs Priority Assets,174c90,Dis vs PA 2 - Tipping Point - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-f1e22b,Disruption vs Priority Assets,b82639,Dis vs PA 3 - Search and Destroy - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+f1e22b,Disruption vs Priority Assets,b82639,Dis vs PA 3 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 9ac38f,Purge the Foe vs Disruption,37d144,PtF vs Dis 1 - Search and Destroy - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 9ac38f,Purge the Foe vs Disruption,7c1b77,PtF vs Dis 2 - Tipping Point - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 9ac38f,Purge the Foe vs Disruption,d91485,PtF vs Dis 3 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 2c7cd1,Disruption vs Reconnaissance,5f6816,Dis vs Rec 1 - Tipping Point - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-2c7cd1,Disruption vs Reconnaissance,41df0f,Dis vs Rec 2 - Dawn of War - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-2c7cd1,Disruption vs Reconnaissance,ea6cfb,Dis vs Rec 3 - Search and Destroy - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-cfeba5,Take and Hold vs Disruption,69c0c0,TnH vs Dis 1 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+2c7cd1,Disruption vs Reconnaissance,41df0f,Dis vs Rec 2 - Search and Destroy - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+2c7cd1,Disruption vs Reconnaissance,ea6cfb,Dis vs Rec 3 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+cfeba5,Take and Hold vs Disruption,69c0c0,TnH vs Dis 1 - Hammer and Anvil - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 cfeba5,Take and Hold vs Disruption,84bc11,TnH vs Dis 2 - Crucible of Battle - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-cfeba5,Take and Hold vs Disruption,428dca,TnH vs Dis 3 - Hammer and Anvil - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-7b5ba7,Priority Assets vs Priority Assets,fc7074,PA vs PA 1 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+cfeba5,Take and Hold vs Disruption,428dca,TnH vs Dis 3 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+7b5ba7,Priority Assets vs Priority Assets,fc7074,PA vs PA 1 - Tipping Point - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 7b5ba7,Priority Assets vs Priority Assets,60d791,PA vs PA 2 - Crucible of Battle - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-7b5ba7,Priority Assets vs Priority Assets,f7a150,PA vs PA 3 - Tipping Point - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-dc8738,Purge the Foe vs Priority Assets,7d235e,PtF vs PA 1 - Dawn of War - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+7b5ba7,Priority Assets vs Priority Assets,f7a150,PA vs PA 3 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+dc8738,Purge the Foe vs Priority Assets,7d235e,PtF vs PA 1 - Hammer and Anvil - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 dc8738,Purge the Foe vs Priority Assets,8f1039,PtF vs PA 2 - Search and Destroy - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-dc8738,Purge the Foe vs Priority Assets,ef3030,PtF vs PA 3 - Hammer and Anvil - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+dc8738,Purge the Foe vs Priority Assets,ef3030,PtF vs PA 3 - Dawn of War - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 32e34a,Priority Assets vs Reconnaissance,c0171d,PA vs Rec 1 - Crucible of Battle - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 32e34a,Priority Assets vs Reconnaissance,2021ea,PA vs Rec 2 - Tipping Point - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 32e34a,Priority Assets vs Reconnaissance,24309e,PA vs Rec 3 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
@@ -120,41 +120,41 @@ eae80b,Take and Hold vs Priority Assets,714139,TnH vs PA 3 - Dawn of War - BTTF,
 3ebbd6,Purge the Foe vs Purge the Foe,93e488,PtF vs PtF 2 - Tipping Point - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 3ebbd6,Purge the Foe vs Purge the Foe,913abf,PtF vs PtF 3 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 a22c33,Purge the Foe vs Reconnaissance,770e2b,PtF vs Recon 1 - Hammer and Anvil - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-a22c33,Purge the Foe vs Reconnaissance,6f0265,PtF vs Recon 2 - Dawn of War - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-a22c33,Purge the Foe vs Reconnaissance,fe8650,PtF vs Recon 3 - Crucible of Battle - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-1e6711,Take and Hold vs Purge the Foe,8111ef,TnH vs PtF 1 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+a22c33,Purge the Foe vs Reconnaissance,6f0265,PtF vs Recon 2 - Crucible of Battle - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+a22c33,Purge the Foe vs Reconnaissance,fe8650,PtF vs Recon 3 - Dawn of War - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+1e6711,Take and Hold vs Purge the Foe,8111ef,TnH vs PtF 1 - Hammer and Anvil - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 1e6711,Take and Hold vs Purge the Foe,4dae86,TnH vs PtF 2 - Search and Destroy - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-1e6711,Take and Hold vs Purge the Foe,607453,TnH vs PtF 3 - Hammer and Anvil - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-793bc0,Reconnaissance vs Reconnaissance,4803a1,Rec vs Rec 1 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+1e6711,Take and Hold vs Purge the Foe,607453,TnH vs PtF 3 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+793bc0,Reconnaissance vs Reconnaissance,4803a1,Rec vs Rec 1 - Tipping Point - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 793bc0,Reconnaissance vs Reconnaissance,aea5e7,Rec vs Rec 2 - Crucible of Battle - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-793bc0,Reconnaissance vs Reconnaissance,f3f2f7,Rec vs Rec 3 - Tipping Point - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+793bc0,Reconnaissance vs Reconnaissance,f3f2f7,Rec vs Rec 3 - Sweeping Engagement - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 109a6b,Take and Hold vs Reconnaissance,92f4fb,TnH vs Rec 1 - Tipping Point - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-109a6b,Take and Hold vs Reconnaissance,8524c6,TnH vs Rec 2 - Dawn of War - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-109a6b,Take and Hold vs Reconnaissance,fffb02,TnH vs Rec 3 - Search and Destroy - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+109a6b,Take and Hold vs Reconnaissance,8524c6,TnH vs Rec 2 - Search and Destroy - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+109a6b,Take and Hold vs Reconnaissance,fffb02,TnH vs Rec 3 - Dawn of War - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 6e0d78,Take and Hold vs Take and Hold,e8556e,TnH vs TnH 1 - Tipping Point - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-6e0d78,Take and Hold vs Take and Hold,0c4960,TnH vs TnH 2 - Dawn of War - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
-6e0d78,Take and Hold vs Take and Hold,6be807,TnH vs TnH 3 - Search and Destroy - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+6e0d78,Take and Hold vs Take and Hold,0c4960,TnH vs TnH 2 - Search and Destroy - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
+6e0d78,Take and Hold vs Take and Hold,6be807,TnH vs TnH 3 - Dawn of War - BTTF,map_crt_battlemaster_bttf,map_type_comp,BTTF,true
 4409ba,Disruption vs Disruption,f0db25,Dis vs Dis 1 - Crucible of Battle - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 4409ba,Disruption vs Disruption,2ce9c8,Dis vs Dis 2 - Tipping Point - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 4409ba,Disruption vs Disruption,85cf99,Dis vs Dis 3 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-f1e22b,Disruption vs Priority Assets,c40c02,Dis vs PA 1 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+f1e22b,Disruption vs Priority Assets,c40c02,Dis vs PA 1 - Search and Destroy - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 f1e22b,Disruption vs Priority Assets,a9e5eb,Dis vs PA 2 - Tipping Point - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-f1e22b,Disruption vs Priority Assets,101a73,Dis vs PA 3 - Search and Destroy - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+f1e22b,Disruption vs Priority Assets,101a73,Dis vs PA 3 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 9ac38f,Purge the Foe vs Disruption,196364,PtF vs Dis 1 - Search and Destroy - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 9ac38f,Purge the Foe vs Disruption,eecf47,PtF vs Dis 2 - Tipping Point - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 9ac38f,Purge the Foe vs Disruption,c34d77,PtF vs Dis 3 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 2c7cd1,Disruption vs Reconnaissance,fb1dee,Dis vs Rec 1 - Tipping Point - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-2c7cd1,Disruption vs Reconnaissance,997f09,Dis vs Rec 2 - Dawn of War - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-2c7cd1,Disruption vs Reconnaissance,add9a2,Dis vs Rec 3 - Search and Destroy - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-cfeba5,Take and Hold vs Disruption,2e846a,TnH vs Dis 1 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+2c7cd1,Disruption vs Reconnaissance,997f09,Dis vs Rec 2 - Search and Destroy - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+2c7cd1,Disruption vs Reconnaissance,add9a2,Dis vs Rec 3 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+cfeba5,Take and Hold vs Disruption,2e846a,TnH vs Dis 1 - Hammer and Anvil - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 cfeba5,Take and Hold vs Disruption,bf3797,TnH vs Dis 2 - Crucible of Battle - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-cfeba5,Take and Hold vs Disruption,016959,TnH vs Dis 3 - Hammer and Anvil - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-7b5ba7,Priority Assets vs Priority Assets,1a81cf,PA vs PA 1 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+cfeba5,Take and Hold vs Disruption,016959,TnH vs Dis 3 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+7b5ba7,Priority Assets vs Priority Assets,1a81cf,PA vs PA 1 - Tipping Point - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 7b5ba7,Priority Assets vs Priority Assets,50834d,PA vs PA 2 - Crucible of Battle - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-7b5ba7,Priority Assets vs Priority Assets,9a389b,PA vs PA 3 - Tipping Point - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-dc8738,Purge the Foe vs Priority Assets,300994,PtF vs PA 1 - Dawn of War - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+7b5ba7,Priority Assets vs Priority Assets,9a389b,PA vs PA 3 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+dc8738,Purge the Foe vs Priority Assets,300994,PtF vs PA 1 - Hammer and Anvil - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 dc8738,Purge the Foe vs Priority Assets,243854,PtF vs PA 2 - Search and Destroy - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-dc8738,Purge the Foe vs Priority Assets,3d614d,PtF vs PA 3 - Hammer and Anvil - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+dc8738,Purge the Foe vs Priority Assets,3d614d,PtF vs PA 3 - Dawn of War - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 32e34a,Priority Assets vs Reconnaissance,65b06b,PA vs Rec 1 - Crucible of Battle - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 32e34a,Priority Assets vs Reconnaissance,0479a2,PA vs Rec 2 - Tipping Point - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 32e34a,Priority Assets vs Reconnaissance,fb17d7,PA vs Rec 3 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
@@ -165,41 +165,41 @@ eae80b,Take and Hold vs Priority Assets,38cb37,TnH vs PA 3 - Dawn of War - Battl
 3ebbd6,Purge the Foe vs Purge the Foe,4f1e47,PtF vs PtF 2 - Tipping Point - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 3ebbd6,Purge the Foe vs Purge the Foe,0fd512,PtF vs PtF 3 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 a22c33,Purge the Foe vs Reconnaissance,e2e756,PtF vs Recon 1 - Hammer and Anvil - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-a22c33,Purge the Foe vs Reconnaissance,916039,PtF vs Recon 2 - Dawn of War - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-a22c33,Purge the Foe vs Reconnaissance,33ce09,PtF vs Recon 3 - Crucible of Battle - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-1e6711,Take and Hold vs Purge the Foe,740bc4,TnH vs PtF 1 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+a22c33,Purge the Foe vs Reconnaissance,916039,PtF vs Recon 2 - Crucible of Battle - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+a22c33,Purge the Foe vs Reconnaissance,33ce09,PtF vs Recon 3 - Dawn of War - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+1e6711,Take and Hold vs Purge the Foe,740bc4,TnH vs PtF 1 - Hammer and Anvil - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 1e6711,Take and Hold vs Purge the Foe,6421ee,TnH vs PtF 2 - Search and Destroy - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-1e6711,Take and Hold vs Purge the Foe,2eba1b,TnH vs PtF 3 - Hammer and Anvil - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-793bc0,Reconnaissance vs Reconnaissance,471f09,Rec vs Rec 1 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+1e6711,Take and Hold vs Purge the Foe,2eba1b,TnH vs PtF 3 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+793bc0,Reconnaissance vs Reconnaissance,471f09,Rec vs Rec 1 - Tipping Point - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 793bc0,Reconnaissance vs Reconnaissance,01acd5,Rec vs Rec 2 - Crucible of Battle - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-793bc0,Reconnaissance vs Reconnaissance,b89027,Rec vs Rec 3 - Tipping Point - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+793bc0,Reconnaissance vs Reconnaissance,b89027,Rec vs Rec 3 - Sweeping Engagement - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 109a6b,Take and Hold vs Reconnaissance,1afea4,TnH vs Rec 1 - Tipping Point - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-109a6b,Take and Hold vs Reconnaissance,afa762,TnH vs Rec 2 - Dawn of War - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-109a6b,Take and Hold vs Reconnaissance,0134c5,TnH vs Rec 3 - Search and Destroy - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+109a6b,Take and Hold vs Reconnaissance,afa762,TnH vs Rec 2 - Search and Destroy - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+109a6b,Take and Hold vs Reconnaissance,0134c5,TnH vs Rec 3 - Dawn of War - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 6e0d78,Take and Hold vs Take and Hold,e26240,TnH vs TnH 1 - Tipping Point - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-6e0d78,Take and Hold vs Take and Hold,c2fd55,TnH vs TnH 2 - Dawn of War - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
-6e0d78,Take and Hold vs Take and Hold,606a88,TnH vs TnH 3 - Search and Destroy - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+6e0d78,Take and Hold vs Take and Hold,c2fd55,TnH vs TnH 2 - Search and Destroy - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
+6e0d78,Take and Hold vs Take and Hold,606a88,TnH vs TnH 3 - Dawn of War - Battlemaster - Armageddon Ruins,map_crt_battlemaster_armageddon_ruins,map_type_comp,Battlemaster - Armageddon Ruins,true
 4409ba,Disruption vs Disruption,5d56a2,Dis vs Dis 1 - Crucible of Battle - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 4409ba,Disruption vs Disruption,daeb94,Dis vs Dis 2 - Tipping Point - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 4409ba,Disruption vs Disruption,cfd960,Dis vs Dis 3 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-f1e22b,Disruption vs Priority Assets,591797,Dis vs PA 1 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+f1e22b,Disruption vs Priority Assets,591797,Dis vs PA 1 - Search and Destroy - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 f1e22b,Disruption vs Priority Assets,74d200,Dis vs PA 2 - Tipping Point - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-f1e22b,Disruption vs Priority Assets,d6e926,Dis vs PA 3 - Search and Destroy - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+f1e22b,Disruption vs Priority Assets,d6e926,Dis vs PA 3 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 9ac38f,Purge the Foe vs Disruption,a17b1a,PtF vs Dis 1 - Search and Destroy - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 9ac38f,Purge the Foe vs Disruption,c7fbed,PtF vs Dis 2 - Tipping Point - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 9ac38f,Purge the Foe vs Disruption,9b9326,PtF vs Dis 3 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 2c7cd1,Disruption vs Reconnaissance,1df237,Dis vs Rec 1 - Tipping Point - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-2c7cd1,Disruption vs Reconnaissance,ed282e,Dis vs Rec 2 - Dawn of War - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-2c7cd1,Disruption vs Reconnaissance,e016c1,Dis vs Rec 3 - Search and Destroy - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-cfeba5,Take and Hold vs Disruption,6886ab,TnH vs Dis 1 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+2c7cd1,Disruption vs Reconnaissance,ed282e,Dis vs Rec 2 - Search and Destroy - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+2c7cd1,Disruption vs Reconnaissance,e016c1,Dis vs Rec 3 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+cfeba5,Take and Hold vs Disruption,6886ab,TnH vs Dis 1 - Hammer and Anvil - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 cfeba5,Take and Hold vs Disruption,f8317e,TnH vs Dis 2 - Crucible of Battle - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-cfeba5,Take and Hold vs Disruption,cef90d,TnH vs Dis 3 - Hammer and Anvil - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-7b5ba7,Priority Assets vs Priority Assets,abfcd3,PA vs PA 1 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+cfeba5,Take and Hold vs Disruption,cef90d,TnH vs Dis 3 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+7b5ba7,Priority Assets vs Priority Assets,abfcd3,PA vs PA 1 - Tipping Point - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 7b5ba7,Priority Assets vs Priority Assets,ac164a,PA vs PA 2 - Crucible of Battle - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-7b5ba7,Priority Assets vs Priority Assets,46552f,PA vs PA 3 - Tipping Point - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-dc8738,Purge the Foe vs Priority Assets,8bdeea,PtF vs PA 1 - Dawn of War - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+7b5ba7,Priority Assets vs Priority Assets,46552f,PA vs PA 3 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+dc8738,Purge the Foe vs Priority Assets,8bdeea,PtF vs PA 1 - Hammer and Anvil - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 dc8738,Purge the Foe vs Priority Assets,10bd38,PtF vs PA 2 - Search and Destroy - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-dc8738,Purge the Foe vs Priority Assets,203d81,PtF vs PA 3 - Hammer and Anvil - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+dc8738,Purge the Foe vs Priority Assets,203d81,PtF vs PA 3 - Dawn of War - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 32e34a,Priority Assets vs Reconnaissance,f37ac8,PA vs Rec 1 - Crucible of Battle - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 32e34a,Priority Assets vs Reconnaissance,ec8297,PA vs Rec 2 - Tipping Point - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 32e34a,Priority Assets vs Reconnaissance,856f52,PA vs Rec 3 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
@@ -210,41 +210,41 @@ eae80b,Take and Hold vs Priority Assets,ce6278,TnH vs PA 3 - Dawn of War - Battl
 3ebbd6,Purge the Foe vs Purge the Foe,1bfa93,PtF vs PtF 2 - Tipping Point - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 3ebbd6,Purge the Foe vs Purge the Foe,07528d,PtF vs PtF 3 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 a22c33,Purge the Foe vs Reconnaissance,e3173f,PtF vs Recon 1 - Hammer and Anvil - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-a22c33,Purge the Foe vs Reconnaissance,b7cd3b,PtF vs Recon 2 - Dawn of War - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-a22c33,Purge the Foe vs Reconnaissance,56af18,PtF vs Recon 3 - Crucible of Battle - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-1e6711,Take and Hold vs Purge the Foe,3ff996,TnH vs PtF 1 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+a22c33,Purge the Foe vs Reconnaissance,b7cd3b,PtF vs Recon 2 - Crucible of Battle - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+a22c33,Purge the Foe vs Reconnaissance,56af18,PtF vs Recon 3 - Dawn of War - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+1e6711,Take and Hold vs Purge the Foe,3ff996,TnH vs PtF 1 - Hammer and Anvil - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 1e6711,Take and Hold vs Purge the Foe,47f9a9,TnH vs PtF 2 - Search and Destroy - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-1e6711,Take and Hold vs Purge the Foe,e5fed9,TnH vs PtF 3 - Hammer and Anvil - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-793bc0,Reconnaissance vs Reconnaissance,db4631,Rec vs Rec 1 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+1e6711,Take and Hold vs Purge the Foe,e5fed9,TnH vs PtF 3 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+793bc0,Reconnaissance vs Reconnaissance,db4631,Rec vs Rec 1 - Tipping Point - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 793bc0,Reconnaissance vs Reconnaissance,c25b2b,Rec vs Rec 2 - Crucible of Battle - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-793bc0,Reconnaissance vs Reconnaissance,e09e26,Rec vs Rec 3 - Tipping Point - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+793bc0,Reconnaissance vs Reconnaissance,e09e26,Rec vs Rec 3 - Sweeping Engagement - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 109a6b,Take and Hold vs Reconnaissance,3abb18,TnH vs Rec 1 - Tipping Point - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-109a6b,Take and Hold vs Reconnaissance,575fe6,TnH vs Rec 2 - Dawn of War - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-109a6b,Take and Hold vs Reconnaissance,75b336,TnH vs Rec 3 - Search and Destroy - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+109a6b,Take and Hold vs Reconnaissance,575fe6,TnH vs Rec 2 - Search and Destroy - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+109a6b,Take and Hold vs Reconnaissance,75b336,TnH vs Rec 3 - Dawn of War - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 6e0d78,Take and Hold vs Take and Hold,942079,TnH vs TnH 1 - Tipping Point - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-6e0d78,Take and Hold vs Take and Hold,9eb5a2,TnH vs TnH 2 - Dawn of War - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
-6e0d78,Take and Hold vs Take and Hold,b9e48c,TnH vs TnH 3 - Search and Destroy - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+6e0d78,Take and Hold vs Take and Hold,9eb5a2,TnH vs TnH 2 - Search and Destroy - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
+6e0d78,Take and Hold vs Take and Hold,b9e48c,TnH vs TnH 3 - Dawn of War - Battlemaster - Imperia (Fancy),map_crt_battlemaster_imperia_fancy,map_type_comp,Battlemaster - Imperia (Fancy),true
 4409ba,Disruption vs Disruption,1ad83f,Dis vs Dis 1 - Crucible of Battle - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 4409ba,Disruption vs Disruption,028b04,Dis vs Dis 2 - Tipping Point - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 4409ba,Disruption vs Disruption,7583c1,Dis vs Dis 3 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-f1e22b,Disruption vs Priority Assets,675ec2,Dis vs PA 1 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+f1e22b,Disruption vs Priority Assets,675ec2,Dis vs PA 1 - Search and Destroy - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 f1e22b,Disruption vs Priority Assets,bfa1dd,Dis vs PA 2 - Tipping Point - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-f1e22b,Disruption vs Priority Assets,6c50b5,Dis vs PA 3 - Search and Destroy - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+f1e22b,Disruption vs Priority Assets,6c50b5,Dis vs PA 3 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 9ac38f,Purge the Foe vs Disruption,8a38e4,PtF vs Dis 1 - Search and Destroy - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 9ac38f,Purge the Foe vs Disruption,1e8d3a,PtF vs Dis 2 - Tipping Point - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 9ac38f,Purge the Foe vs Disruption,4d98f9,PtF vs Dis 3 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 2c7cd1,Disruption vs Reconnaissance,96a355,Dis vs Rec 1 - Tipping Point - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-2c7cd1,Disruption vs Reconnaissance,921dfc,Dis vs Rec 2 - Dawn of War - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-2c7cd1,Disruption vs Reconnaissance,1f8a2f,Dis vs Rec 3 - Search and Destroy - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-cfeba5,Take and Hold vs Disruption,c48cee,TnH vs Dis 1 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+2c7cd1,Disruption vs Reconnaissance,921dfc,Dis vs Rec 2 - Search and Destroy - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+2c7cd1,Disruption vs Reconnaissance,1f8a2f,Dis vs Rec 3 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+cfeba5,Take and Hold vs Disruption,c48cee,TnH vs Dis 1 - Hammer and Anvil - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 cfeba5,Take and Hold vs Disruption,e2c87a,TnH vs Dis 2 - Crucible of Battle - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-cfeba5,Take and Hold vs Disruption,b3ece5,TnH vs Dis 3 - Hammer and Anvil - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-7b5ba7,Priority Assets vs Priority Assets,931fc7,PA vs PA 1 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+cfeba5,Take and Hold vs Disruption,b3ece5,TnH vs Dis 3 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+7b5ba7,Priority Assets vs Priority Assets,931fc7,PA vs PA 1 - Tipping Point - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 7b5ba7,Priority Assets vs Priority Assets,a0520d,PA vs PA 2 - Crucible of Battle - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-7b5ba7,Priority Assets vs Priority Assets,452ad4,PA vs PA 3 - Tipping Point - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-dc8738,Purge the Foe vs Priority Assets,eae507,PtF vs PA 1 - Dawn of War - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+7b5ba7,Priority Assets vs Priority Assets,452ad4,PA vs PA 3 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+dc8738,Purge the Foe vs Priority Assets,eae507,PtF vs PA 1 - Hammer and Anvil - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 dc8738,Purge the Foe vs Priority Assets,d04ce8,PtF vs PA 2 - Search and Destroy - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-dc8738,Purge the Foe vs Priority Assets,afed9d,PtF vs PA 3 - Hammer and Anvil - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+dc8738,Purge the Foe vs Priority Assets,afed9d,PtF vs PA 3 - Dawn of War - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 32e34a,Priority Assets vs Reconnaissance,543633,PA vs Rec 1 - Crucible of Battle - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 32e34a,Priority Assets vs Reconnaissance,44e1bf,PA vs Rec 2 - Tipping Point - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 32e34a,Priority Assets vs Reconnaissance,bb0cbb,PA vs Rec 3 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
@@ -255,41 +255,41 @@ eae80b,Take and Hold vs Priority Assets,5ca73a,TnH vs PA 3 - Dawn of War - Battl
 3ebbd6,Purge the Foe vs Purge the Foe,b97734,PtF vs PtF 2 - Tipping Point - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 3ebbd6,Purge the Foe vs Purge the Foe,fce111,PtF vs PtF 3 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 a22c33,Purge the Foe vs Reconnaissance,6bed2d,PtF vs Recon 1 - Hammer and Anvil - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-a22c33,Purge the Foe vs Reconnaissance,f3e7e8,PtF vs Recon 2 - Dawn of War - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-a22c33,Purge the Foe vs Reconnaissance,c269d8,PtF vs Recon 3 - Crucible of Battle - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-1e6711,Take and Hold vs Purge the Foe,1b0024,TnH vs PtF 1 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+a22c33,Purge the Foe vs Reconnaissance,f3e7e8,PtF vs Recon 2 - Crucible of Battle - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+a22c33,Purge the Foe vs Reconnaissance,c269d8,PtF vs Recon 3 - Dawn of War - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+1e6711,Take and Hold vs Purge the Foe,1b0024,TnH vs PtF 1 - Hammer and Anvil - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 1e6711,Take and Hold vs Purge the Foe,b7f7b1,TnH vs PtF 2 - Search and Destroy - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-1e6711,Take and Hold vs Purge the Foe,52901a,TnH vs PtF 3 - Hammer and Anvil - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-793bc0,Reconnaissance vs Reconnaissance,46c164,Rec vs Rec 1 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+1e6711,Take and Hold vs Purge the Foe,52901a,TnH vs PtF 3 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+793bc0,Reconnaissance vs Reconnaissance,46c164,Rec vs Rec 1 - Tipping Point - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 793bc0,Reconnaissance vs Reconnaissance,3aceae,Rec vs Rec 2 - Crucible of Battle - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-793bc0,Reconnaissance vs Reconnaissance,e42326,Rec vs Rec 3 - Tipping Point - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+793bc0,Reconnaissance vs Reconnaissance,e42326,Rec vs Rec 3 - Sweeping Engagement - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 109a6b,Take and Hold vs Reconnaissance,8fa5ac,TnH vs Rec 1 - Tipping Point - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-109a6b,Take and Hold vs Reconnaissance,b61b55,TnH vs Rec 2 - Dawn of War - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-109a6b,Take and Hold vs Reconnaissance,c81515,TnH vs Rec 3 - Search and Destroy - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+109a6b,Take and Hold vs Reconnaissance,b61b55,TnH vs Rec 2 - Search and Destroy - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+109a6b,Take and Hold vs Reconnaissance,c81515,TnH vs Rec 3 - Dawn of War - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 6e0d78,Take and Hold vs Take and Hold,f9855f,TnH vs TnH 1 - Tipping Point - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-6e0d78,Take and Hold vs Take and Hold,92dd42,TnH vs TnH 2 - Dawn of War - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
-6e0d78,Take and Hold vs Take and Hold,00f695,TnH vs TnH 3 - Search and Destroy - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+6e0d78,Take and Hold vs Take and Hold,92dd42,TnH vs TnH 2 - Search and Destroy - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
+6e0d78,Take and Hold vs Take and Hold,00f695,TnH vs TnH 3 - Dawn of War - Battlemaster - GMS,map_crt_battlemaster_gms,map_type_comp,Battlemaster - GMS,true
 4409ba,Disruption vs Disruption,23a3d5,Dis vs Dis 1 - Crucible of Battle - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 4409ba,Disruption vs Disruption,704480,Dis vs Dis 2 - Tipping Point - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 4409ba,Disruption vs Disruption,6133a9,Dis vs Dis 3 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-f1e22b,Disruption vs Priority Assets,71c10e,Dis vs PA 1 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+f1e22b,Disruption vs Priority Assets,71c10e,Dis vs PA 1 - Search and Destroy - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 f1e22b,Disruption vs Priority Assets,a8d5a7,Dis vs PA 2 - Tipping Point - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-f1e22b,Disruption vs Priority Assets,1194b2,Dis vs PA 3 - Search and Destroy - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+f1e22b,Disruption vs Priority Assets,1194b2,Dis vs PA 3 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 9ac38f,Purge the Foe vs Disruption,a40811,PtF vs Dis 1 - Search and Destroy - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 9ac38f,Purge the Foe vs Disruption,4ecdfb,PtF vs Dis 2 - Tipping Point - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 9ac38f,Purge the Foe vs Disruption,566021,PtF vs Dis 3 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 2c7cd1,Disruption vs Reconnaissance,70baa0,Dis vs Rec 1 - Tipping Point - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-2c7cd1,Disruption vs Reconnaissance,b9c88c,Dis vs Rec 2 - Dawn of War - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-2c7cd1,Disruption vs Reconnaissance,afd1af,Dis vs Rec 3 - Search and Destroy - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-cfeba5,Take and Hold vs Disruption,4c4eb2,TnH vs Dis 1 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+2c7cd1,Disruption vs Reconnaissance,b9c88c,Dis vs Rec 2 - Search and Destroy - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+2c7cd1,Disruption vs Reconnaissance,afd1af,Dis vs Rec 3 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+cfeba5,Take and Hold vs Disruption,4c4eb2,TnH vs Dis 1 - Hammer and Anvil - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 cfeba5,Take and Hold vs Disruption,1227a9,TnH vs Dis 2 - Crucible of Battle - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-cfeba5,Take and Hold vs Disruption,45d139,TnH vs Dis 3 - Hammer and Anvil - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-7b5ba7,Priority Assets vs Priority Assets,28084f,PA vs PA 1 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+cfeba5,Take and Hold vs Disruption,45d139,TnH vs Dis 3 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+7b5ba7,Priority Assets vs Priority Assets,28084f,PA vs PA 1 - Tipping Point - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 7b5ba7,Priority Assets vs Priority Assets,70b1ba,PA vs PA 2 - Crucible of Battle - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-7b5ba7,Priority Assets vs Priority Assets,19c24e,PA vs PA 3 - Tipping Point - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-dc8738,Purge the Foe vs Priority Assets,443918,PtF vs PA 1 - Dawn of War - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+7b5ba7,Priority Assets vs Priority Assets,19c24e,PA vs PA 3 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+dc8738,Purge the Foe vs Priority Assets,443918,PtF vs PA 1 - Hammer and Anvil - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 dc8738,Purge the Foe vs Priority Assets,8e4ae1,PtF vs PA 2 - Search and Destroy - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-dc8738,Purge the Foe vs Priority Assets,0441f2,PtF vs PA 3 - Hammer and Anvil - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+dc8738,Purge the Foe vs Priority Assets,0441f2,PtF vs PA 3 - Dawn of War - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 32e34a,Priority Assets vs Reconnaissance,d1eb91,PA vs Rec 1 - Crucible of Battle - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 32e34a,Priority Assets vs Reconnaissance,94ba43,PA vs Rec 2 - Tipping Point - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 32e34a,Priority Assets vs Reconnaissance,015df2,PA vs Rec 3 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
@@ -300,41 +300,41 @@ eae80b,Take and Hold vs Priority Assets,0843ed,TnH vs PA 3 - Dawn of War - LCT -
 3ebbd6,Purge the Foe vs Purge the Foe,74d97c,PtF vs PtF 2 - Tipping Point - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 3ebbd6,Purge the Foe vs Purge the Foe,8011cf,PtF vs PtF 3 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 a22c33,Purge the Foe vs Reconnaissance,f8e768,PtF vs Recon 1 - Hammer and Anvil - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-a22c33,Purge the Foe vs Reconnaissance,e9ec29,PtF vs Recon 2 - Dawn of War - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-a22c33,Purge the Foe vs Reconnaissance,ffa321,PtF vs Recon 3 - Crucible of Battle - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-1e6711,Take and Hold vs Purge the Foe,526c24,TnH vs PtF 1 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+a22c33,Purge the Foe vs Reconnaissance,e9ec29,PtF vs Recon 2 - Crucible of Battle - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+a22c33,Purge the Foe vs Reconnaissance,ffa321,PtF vs Recon 3 - Dawn of War - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+1e6711,Take and Hold vs Purge the Foe,526c24,TnH vs PtF 1 - Hammer and Anvil - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 1e6711,Take and Hold vs Purge the Foe,cddff6,TnH vs PtF 2 - Search and Destroy - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-1e6711,Take and Hold vs Purge the Foe,43bce9,TnH vs PtF 3 - Hammer and Anvil - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-793bc0,Reconnaissance vs Reconnaissance,c46d89,Rec vs Rec 1 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+1e6711,Take and Hold vs Purge the Foe,43bce9,TnH vs PtF 3 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+793bc0,Reconnaissance vs Reconnaissance,c46d89,Rec vs Rec 1 - Tipping Point - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 793bc0,Reconnaissance vs Reconnaissance,bdff3c,Rec vs Rec 2 - Crucible of Battle - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-793bc0,Reconnaissance vs Reconnaissance,a6d2bc,Rec vs Rec 3 - Tipping Point - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+793bc0,Reconnaissance vs Reconnaissance,a6d2bc,Rec vs Rec 3 - Sweeping Engagement - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 109a6b,Take and Hold vs Reconnaissance,862678,TnH vs Rec 1 - Tipping Point - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-109a6b,Take and Hold vs Reconnaissance,d2ed24,TnH vs Rec 2 - Dawn of War - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-109a6b,Take and Hold vs Reconnaissance,977318,TnH vs Rec 3 - Search and Destroy - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+109a6b,Take and Hold vs Reconnaissance,d2ed24,TnH vs Rec 2 - Search and Destroy - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+109a6b,Take and Hold vs Reconnaissance,977318,TnH vs Rec 3 - Dawn of War - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 6e0d78,Take and Hold vs Take and Hold,cd833d,TnH vs TnH 1 - Tipping Point - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-6e0d78,Take and Hold vs Take and Hold,e01bb0,TnH vs TnH 2 - Dawn of War - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
-6e0d78,Take and Hold vs Take and Hold,ec29e5,TnH vs TnH 3 - Search and Destroy - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+6e0d78,Take and Hold vs Take and Hold,e01bb0,TnH vs TnH 2 - Search and Destroy - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
+6e0d78,Take and Hold vs Take and Hold,ec29e5,TnH vs TnH 3 - Dawn of War - LCT - Ice Colony,map_crt_lct_ice_colony,map_type_comp,LCT - Ice Colony,true
 4409ba,Disruption vs Disruption,50af4e,Dis vs Dis 1 - Crucible of Battle - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 4409ba,Disruption vs Disruption,ac83ed,Dis vs Dis 2 - Tipping Point - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 4409ba,Disruption vs Disruption,63ab06,Dis vs Dis 3 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-f1e22b,Disruption vs Priority Assets,f771a8,Dis vs PA 1 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+f1e22b,Disruption vs Priority Assets,f771a8,Dis vs PA 1 - Search and Destroy - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 f1e22b,Disruption vs Priority Assets,08ca04,Dis vs PA 2 - Tipping Point - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-f1e22b,Disruption vs Priority Assets,9dc128,Dis vs PA 3 - Search and Destroy - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+f1e22b,Disruption vs Priority Assets,9dc128,Dis vs PA 3 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 9ac38f,Purge the Foe vs Disruption,84be80,PtF vs Dis 1 - Search and Destroy - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 9ac38f,Purge the Foe vs Disruption,415116,PtF vs Dis 2 - Tipping Point - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 9ac38f,Purge the Foe vs Disruption,be1b10,PtF vs Dis 3 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 2c7cd1,Disruption vs Reconnaissance,1660cc,Dis vs Rec 1 - Tipping Point - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-2c7cd1,Disruption vs Reconnaissance,0eb551,Dis vs Rec 2 - Dawn of War - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-2c7cd1,Disruption vs Reconnaissance,a8566a,Dis vs Rec 3 - Search and Destroy - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-cfeba5,Take and Hold vs Disruption,bc6e21,TnH vs Dis 1 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+2c7cd1,Disruption vs Reconnaissance,0eb551,Dis vs Rec 2 - Search and Destroy - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+2c7cd1,Disruption vs Reconnaissance,a8566a,Dis vs Rec 3 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+cfeba5,Take and Hold vs Disruption,bc6e21,TnH vs Dis 1 - Hammer and Anvil - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 cfeba5,Take and Hold vs Disruption,c54bba,TnH vs Dis 2 - Crucible of Battle - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-cfeba5,Take and Hold vs Disruption,8570f1,TnH vs Dis 3 - Hammer and Anvil - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-7b5ba7,Priority Assets vs Priority Assets,35ae7d,PA vs PA 1 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+cfeba5,Take and Hold vs Disruption,8570f1,TnH vs Dis 3 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+7b5ba7,Priority Assets vs Priority Assets,35ae7d,PA vs PA 1 - Tipping Point - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 7b5ba7,Priority Assets vs Priority Assets,c9501f,PA vs PA 2 - Crucible of Battle - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-7b5ba7,Priority Assets vs Priority Assets,0d693f,PA vs PA 3 - Tipping Point - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-dc8738,Purge the Foe vs Priority Assets,927e0d,PtF vs PA 1 - Dawn of War - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+7b5ba7,Priority Assets vs Priority Assets,0d693f,PA vs PA 3 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+dc8738,Purge the Foe vs Priority Assets,927e0d,PtF vs PA 1 - Hammer and Anvil - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 dc8738,Purge the Foe vs Priority Assets,5e8536,PtF vs PA 2 - Search and Destroy - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-dc8738,Purge the Foe vs Priority Assets,9714b4,PtF vs PA 3 - Hammer and Anvil - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+dc8738,Purge the Foe vs Priority Assets,9714b4,PtF vs PA 3 - Dawn of War - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 32e34a,Priority Assets vs Reconnaissance,4fb452,PA vs Rec 1 - Crucible of Battle - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 32e34a,Priority Assets vs Reconnaissance,346b65,PA vs Rec 2 - Tipping Point - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 32e34a,Priority Assets vs Reconnaissance,69f640,PA vs Rec 3 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
@@ -345,17 +345,17 @@ eae80b,Take and Hold vs Priority Assets,d10e2a,TnH vs PA 3 - Dawn of War - LCT -
 3ebbd6,Purge the Foe vs Purge the Foe,e5ed1e,PtF vs PtF 2 - Tipping Point - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 3ebbd6,Purge the Foe vs Purge the Foe,1456a8,PtF vs PtF 3 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 a22c33,Purge the Foe vs Reconnaissance,ceb137,PtF vs Recon 1 - Hammer and Anvil - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-a22c33,Purge the Foe vs Reconnaissance,fbb2e7,PtF vs Recon 2 - Dawn of War - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-a22c33,Purge the Foe vs Reconnaissance,55d722,PtF vs Recon 3 - Crucible of Battle - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-1e6711,Take and Hold vs Purge the Foe,7889c4,TnH vs PtF 1 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+a22c33,Purge the Foe vs Reconnaissance,fbb2e7,PtF vs Recon 2 - Crucible of Battle - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+a22c33,Purge the Foe vs Reconnaissance,55d722,PtF vs Recon 3 - Dawn of War - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+1e6711,Take and Hold vs Purge the Foe,7889c4,TnH vs PtF 1 - Hammer and Anvil - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 1e6711,Take and Hold vs Purge the Foe,fe7086,TnH vs PtF 2 - Search and Destroy - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-1e6711,Take and Hold vs Purge the Foe,01eafe,TnH vs PtF 3 - Hammer and Anvil - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-793bc0,Reconnaissance vs Reconnaissance,a66e9d,Rec vs Rec 1 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+1e6711,Take and Hold vs Purge the Foe,01eafe,TnH vs PtF 3 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+793bc0,Reconnaissance vs Reconnaissance,a66e9d,Rec vs Rec 1 - Tipping Point - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 793bc0,Reconnaissance vs Reconnaissance,ebbcb8,Rec vs Rec 2 - Crucible of Battle - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-793bc0,Reconnaissance vs Reconnaissance,febdcb,Rec vs Rec 3 - Tipping Point - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+793bc0,Reconnaissance vs Reconnaissance,febdcb,Rec vs Rec 3 - Sweeping Engagement - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 109a6b,Take and Hold vs Reconnaissance,4a1a5d,TnH vs Rec 1 - Tipping Point - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-109a6b,Take and Hold vs Reconnaissance,b39164,TnH vs Rec 2 - Dawn of War - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-109a6b,Take and Hold vs Reconnaissance,1b7461,TnH vs Rec 3 - Search and Destroy - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+109a6b,Take and Hold vs Reconnaissance,b39164,TnH vs Rec 2 - Search and Destroy - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+109a6b,Take and Hold vs Reconnaissance,1b7461,TnH vs Rec 3 - Dawn of War - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
 6e0d78,Take and Hold vs Take and Hold,f25cf6,TnH vs TnH 1 - Tipping Point - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-6e0d78,Take and Hold vs Take and Hold,fcd6e2,TnH vs TnH 2 - Dawn of War - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
-6e0d78,Take and Hold vs Take and Hold,214400,TnH vs TnH 3 - Search and Destroy - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+6e0d78,Take and Hold vs Take and Hold,fcd6e2,TnH vs TnH 2 - Search and Destroy - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true
+6e0d78,Take and Hold vs Take and Hold,214400,TnH vs TnH 3 - Dawn of War - LCT - Mars Base,map_crt_lct_mars_base,map_type_comp,LCT - Mars Base,true

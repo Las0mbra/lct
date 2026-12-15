@@ -136,7 +136,6 @@ class ValidateMapsTest(unittest.TestCase):
                 "lct_mars_base",
                 "battlemaster_armageddon_ruins",
                 "battlemaster_imperia_fancy",
-                "t5s2",
             },
             set(re.findall(r'"([^"]+)"', default_block)),
         )
@@ -331,8 +330,20 @@ class ValidateMapsTest(unittest.TestCase):
             map_type = row["map_type_tag"].removeprefix(validate_maps.MAP_TYPE_TAG_PREFIX + "_")
             expected_types[map_type] = expected_types.get(map_type, 0) + 1
 
+        # Packs may carry different names for one matchup slot (e.g. T5S2 keeps
+        # the previous deployment of a layout GW has since changed), so the
+        # distinct-name count follows the manifest; the slot count stays 15 x 3.
+        logical_names = {
+            row["card_name"].removesuffix(" - " + row["creator_display"]).strip().casefold()
+            for row in manifest_rows
+        }
+        matchup_slots = {
+            (row["deck_guid"], row["card_name"].split(" - ", 1)[0].rsplit(" ", 1)[1])
+            for row in manifest_rows
+        }
         self.assertEqual(len(manifest_rows), stats["cards"])
-        self.assertEqual(45, stats["logical_layouts"])
+        self.assertEqual(len(logical_names), stats["logical_layouts"])
+        self.assertEqual(45, len(matchup_slots))
         self.assertEqual(15, stats["source_containers"])
         self.assertEqual(expected_types, dict(stats["map_types"]))
         self.assertEqual(25, stats["mapped_matchups"])
