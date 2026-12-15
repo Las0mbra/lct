@@ -836,6 +836,9 @@ local function isInBounds(p, b)
         and p.y > b.miny and p.y < b.maxy
 end
 
+-- Include the spawned dice row near the mat edge in both rolling and counting.
+local DICE_EDGE_INSET = 1.5
+
 -- Dice on this mat: settled (resting), not held, and outside the lethal zone.
 function getDice()
     local dice = {}
@@ -849,12 +852,12 @@ function getDice()
 
     if currentMat == "Red" then
         right = right - 5
-        back  = back  + 2.9
+        back  = back  + DICE_EDGE_INSET
         front = front - 0.5
     else
         left  = left  + 5
         back  = back  + 0.5
-        front = front - 2.9
+        front = front - DICE_EDGE_INSET
     end
 
     local lbound = getLethalZoneBounds()
@@ -1822,12 +1825,12 @@ function checkDice()
     local upperBound = b.center.z + b.size.z/2
     if currentMat == "Red" then
         rightBound = rightBound - 5
-        lowerBound = lowerBound + 2.9
+        lowerBound = lowerBound + DICE_EDGE_INSET
         upperBound = upperBound - 0.5
     else
         leftBound  = leftBound  + 5
         lowerBound = lowerBound + 0.5
-        upperBound = upperBound - 2.9
+        upperBound = upperBound - DICE_EDGE_INSET
     end
     local ylowerBound = b.center.y - b.size.y/2
 
