@@ -67,109 +67,141 @@ local VALID_BASE_SIZES_IN_MM = {
     {x = 170, z = 109}
 }
 
+-- ── Top toolbar buttons (Roll all, Ordered, +Xd6, colour swatches, Dice+...) ──
+-- Authored 10x larger and drawn at scale 0.1, like every other button on the
+-- mat. TTS 2.0 button backgrounds have fixed-size rounded corners/padding, so a
+-- button only ~50 units tall (the old unscaled values) renders as a thin pill
+-- with its label spilling out. On-screen size is height*scale.
+-- Fonts stay below the button height so labels fit inside the background.
+TOOLBAR_SCALE        = {0.1, 0.1, 0.1}
+TOOLBAR_BTN_HEIGHT   = 700   -- one-line buttons (old: 50 unscaled)
+TOOLBAR_FONT         = 480   -- old: 60 unscaled; keep below TOOLBAR_BTN_HEIGHT
+CLEAR_MAT_BTN_HEIGHT = 1100  -- two-line "Clear mat\n(right click)"
+CLEAR_MAT_FONT       = 440
+
+-- Layout. Positions are in the mat's local units; button width is in button
+-- units. Under TTS 2.0 a background is drawn across its full width, so buttons
+-- whose width equalled their centre spacing touched. Widths are now given in
+-- local units (toolbarWidth) so every gap is explicit.
+-- BTN_UNITS_PER_LOCAL was measured in-game: an unscaled width of 250 exactly
+-- filled a 0.47 local step. Tweak it if gaps come out larger/smaller than ~0.07.
+BTN_UNITS_PER_LOCAL = 532
+function toolbarWidth(localWidth)
+    return math.floor(localWidth * BTN_UNITS_PER_LOCAL / TOOLBAR_SCALE[1] + 0.5)
+end
+-- Groups, left to right (gap 0.07 inside a group, ~0.2 between groups):
+--   roll actions  Roll all -3.495 / Ordered -2.595 (w 0.75), In 2s -1.86 / In 3s -1.37 (w 0.42);
+--                 0.15 gaps around Ordered: wide buttons render a bit wider than
+--                 toolbarWidth predicts and closed a 0.07 gap
+--   spawn         +1d6 .. +25d6, +1d3: from -0.79 in steps of 0.47 (w 0.40)
+--   colours       4 squares from 3.045 in steps of 0.26 (0.19 square),
+--                 White 4.24 / Dice+ 4.71 (w 0.40)
+--   Custom Dice   6.35 on its own at the far end
+
 clearAllDiceBtn={
     label="Clear mat\n(right click)", click_function="clearDiceAll", function_owner=self,
-    position={-4.6, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=400,
-    font_size=60, color={0,0,0}, font_color={1,1,1}
+    position={-4.6, Yoffset ,-0.87}, rotation={0,0,0}, height=CLEAR_MAT_BTN_HEIGHT, width=4000, scale=TOOLBAR_SCALE,
+    font_size=CLEAR_MAT_FONT, color={0,0,0}, font_color={1,1,1}
 }
 
 rollAllBtn={
     label="Roll all dice", tooltip="Roll all dice on the mat.", click_function="RollAllDice", function_owner=self,
-    position={-3.5, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=520,
-    font_size=60, color={1,1,1}, font_color={0,0,0}
+    position={-3.495, Yoffset, -0.87}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.75), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={1,1,1}, font_color={0,0,0}
 }
 
 orderedRollLabel = "Ordered roll"
 orderedRollTooltip = "Roll all dice, and display them in the order they're rolled in rather than by results."
 orderedRollBtn={
     label=orderedRollLabel, tooltip=orderedRollTooltip, click_function="RollDiceOrdered", function_owner=self,
-    position={-2.4, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=520,
-    font_size=60, color={1,1,1}, font_color={0,0,0}
+    position={-2.595, Yoffset, -0.87}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.75), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={1,1,1}, font_color={0,0,0}
 }
 orderedRollGroup2Label = "In 2s"
 orderedRollGroup2Tooltip = "Roll all dice, and display them in the order they're rolled in rather than by results, grouped into 2s."
 orderedRollGroup2Btn={
     label=orderedRollGroup2Label, tooltip=orderedRollGroup2Tooltip, click_function="RollDiceOrderedGroup2", function_owner=self,
-    position={-1.6, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=250,
-    font_size=60, color={1,1,1}, font_color={0,0,0}
+    position={-1.86, Yoffset, -0.87}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.42), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={1,1,1}, font_color={0,0,0}
 }
 orderedRollGroup3Label = "In 3s"
 orderedRollGroup3Tooltip = "Roll all dice, and display them in the order they're rolled in rather than by results, grouped into 3s."
 orderedRollGroup3Btn={
     label=orderedRollGroup3Label, tooltip=orderedRollGroup3Tooltip, click_function="RollDiceOrderedGroup3", function_owner=self,
-    position={-1.1, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=250,
-    font_size=60, color={1,1,1}, font_color={0,0,0}
+    position={-1.37, Yoffset, -0.87}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.42), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={1,1,1}, font_color={0,0,0}
 }
 
 add1d6Btn={
     label="+ 1d6", click_function="spawnDice1", function_owner=self,
     tooltip="Left click: Spawns 1d6\nRight click: Quick-roll 1d6 (instant)",
-    position={-0.5, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=250,
-    font_size=60, color={0.7,0.7,0.7}, font_color={0,0,0}
+    position={-0.79, Yoffset, -0.87}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.40), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={0.7,0.7,0.7}, font_color={0,0,0}
 }
 add2d6Btn={
     label="+ 2d6", click_function="spawnDice2", function_owner=self,
     tooltip="Left click: Spawns 2d6\nRight click: Quick-roll 2d6 (instant)",
-    position={-0.03, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=250,
-    font_size=60, color={0.7,0.7,0.7}, font_color={0,0,0}
+    position={-0.32, Yoffset, -0.87}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.40), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={0.7,0.7,0.7}, font_color={0,0,0}
 }
 add3d6Btn={
     label="+ 3d6", click_function="spawnDice3", function_owner=self,
     tooltip="Left click: Spawns 3d6\nRight click: Quick-roll 3d6 (instant)",
-    position={0.44, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=250,
-    font_size=60, color={0.7,0.7,0.7}, font_color={0,0,0}
+    position={0.15, Yoffset, -0.87}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.40), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={0.7,0.7,0.7}, font_color={0,0,0}
 }
 add4d6Btn={
     label="+ 4d6", click_function="spawnDice4", function_owner=self,
     tooltip="Left click: Spawns 4d6\nRight click: Quick-roll 4d6 (instant)",
-    position={0.91, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=250,
-    font_size=60, color={0.7,0.7,0.7}, font_color={0,0,0}
+    position={0.62, Yoffset, -0.87}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.40), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={0.7,0.7,0.7}, font_color={0,0,0}
 }
 add5d6Btn={
     label="+ 5d6", click_function="spawnDice5", function_owner=self,
     tooltip="Left click: Spawns 5d6\nRight click: Quick-roll 5d6 (instant)",
-    position={1.38, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=250,
-    font_size=60, color={0.7,0.7,0.7}, font_color={0,0,0}
+    position={1.09, Yoffset, -0.87}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.40), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={0.7,0.7,0.7}, font_color={0,0,0}
 }
 add10d6Btn={
     label="+ 10d6", click_function="spawnDice10", function_owner=self,
     tooltip="Spawns 10d6 dice",
-    position={1.85, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=250,
-    font_size=60, color={0.7,0.7,0.7}, font_color={0,0,0}
+    position={1.56, Yoffset, -0.87}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.40), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={0.7,0.7,0.7}, font_color={0,0,0}
 }
 add25d6Btn={
     label="+ 25d6", click_function="spawnDice25", function_owner=self,
     tooltip="Spawns 25d6 dice",
-    position={2.32, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=250,
-    font_size=60, color={0.7,0.7,0.7}, font_color={0,0,0}
+    position={2.03, Yoffset, -0.87}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.40), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={0.7,0.7,0.7}, font_color={0,0,0}
 }
 add1d3Btn={
     label="+ 1d3", click_function="spawnDice1d3", function_owner=self,
     tooltip="Left click: Spawns 1d3\nRight click: Quick-roll 1d3 (instant)",
-    position={2.79, Yoffset ,-0.87}, rotation={0,0,0}, height=50, width=250,
-    font_size=60, color={1,1,1}, font_color={0,0,0}
+    position={2.5, Yoffset, -0.87}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.40), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={1,1,1}, font_color={0,0,0}
 }
 
-colorBtnDimension=150
-colorBtnOffset=3.2
+colorBtnDimension=toolbarWidth(0.19)   -- square swatch, drawn at TOOLBAR_SCALE
+colorBtnOffset=3.045
+colorBtnStep=0.26   -- swatch spacing, across (x) and between Dice+ rows (z)
 color1Btn={
     label="", click_function="modifyMenu1", function_owner=self,
-    position={colorBtnOffset, Yoffset ,-0.87}, rotation={0,0,0}, height=colorBtnDimension, width=colorBtnDimension,
+    position={colorBtnOffset, Yoffset ,-0.87}, rotation={0,0,0}, height=colorBtnDimension, width=colorBtnDimension, scale=TOOLBAR_SCALE,
     font_size=60, color="Red", font_color={0,0,0}
 }
 color2Btn={
     label="", click_function="modifyMenu2", function_owner=self,
-    position={colorBtnOffset+0.35, Yoffset ,-0.87}, rotation={0,0,0}, height=colorBtnDimension, width=colorBtnDimension,
+    position={colorBtnOffset + colorBtnStep, Yoffset ,-0.87}, rotation={0,0,0}, height=colorBtnDimension, width=colorBtnDimension, scale=TOOLBAR_SCALE,
     font_size=60, color="Blue", font_color={0,0,0}
 }
 color3Btn={
     label="", click_function="modifyMenu3", function_owner=self,
-    position={colorBtnOffset+0.35*2, Yoffset ,-0.87}, rotation={0,0,0}, height=colorBtnDimension, width=colorBtnDimension,
+    position={colorBtnOffset + colorBtnStep*2, Yoffset ,-0.87}, rotation={0,0,0}, height=colorBtnDimension, width=colorBtnDimension, scale=TOOLBAR_SCALE,
     font_size=60, color="Black", font_color={0,0,0}
 }
 color4Btn={
     label="", click_function="modifyMenu4", function_owner=self,
-    position={colorBtnOffset+0.35*3, Yoffset ,-0.87}, rotation={0,0,0}, height=colorBtnDimension, width=colorBtnDimension,
+    position={colorBtnOffset + colorBtnStep*3, Yoffset ,-0.87}, rotation={0,0,0}, height=colorBtnDimension, width=colorBtnDimension, scale=TOOLBAR_SCALE,
     font_size=60, color="Green", font_color={0,0,0}
 }
 -- Pip-colour toggle, sitting between the Green swatch and Dice+. Click flips every
@@ -179,8 +211,8 @@ color4Btn={
 pipColorBtn=
 {
   label="White", click_function="swapPipColor", function_owner=self,
-  position={colorBtnOffset + 0.35 * 4 + 0.1, Yoffset, -0.87}, rotation={0, 0, 0}, height=50, width=250,
-  font_size=60, color="White", font_color="Black"
+  position={4.24, Yoffset, -0.87}, rotation={0, 0, 0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.40), scale=TOOLBAR_SCALE,
+  font_size=TOOLBAR_FONT, color="White", font_color="Black"
 }
 
 -- "Dice+" sits to the right of the pip toggle. It expands a second row of extra
@@ -188,34 +220,34 @@ pipColorBtn=
 -- them when clicked again.
 dicePlusBtn={
   label="Dice+", tooltip="Show/hide extra dice colours", click_function="toggleDicePlus", function_owner=self,
-  position={colorBtnOffset + 0.35 * 4 + 0.6, Yoffset, -0.87}, rotation={0, 0, 0}, height=50, width=250,
-  font_size=60, color={1, 1, 1}, font_color={0, 0, 0}
+  position={4.71, Yoffset, -0.87}, rotation={0, 0, 0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.40), scale=TOOLBAR_SCALE,
+  font_size=TOOLBAR_FONT, color={1, 1, 1}, font_color={0, 0, 0}
 }
 
--- Extra colour squares revealed by Dice+. Same X as the four base swatches, Z
--- dropped by 1.5 so they form a second row. Created/destroyed on toggle.
+-- Extra colour squares revealed by Dice+. Same X grid as the four base swatches,
+-- in two rows below them. Created/destroyed on toggle.
 dicePlusExpanded = false
--- Button positions are in the mat's LOCAL space and the mat is scaled 3.75x, so a
--- local Z step of 0.4 lands ~1.5 world units apart (0.4 * 3.75). Row 1 sits below
--- the base swatches; row 2 another equal step further out.
+-- Button positions are in the mat's LOCAL space. Rows step by colorBtnStep in Z
+-- (the same spacing as across), so the grid has even gaps: row 1 directly below
+-- the base swatches, row 2 one more step further out.
 -- Colours are tuned to a mid luminance band (~WCAG 0.12-0.30) so each die stays
 -- legible with EITHER white or black pips: dark hues are lifted, light hues are
 -- muddied (e.g. yellow -> mustard) since a vivid light colour can't hold white pips.
 dicePlusColors = {
-    -- Row 1 (Z = -1.27)
-    { fn = "dicePlusPurple",   color = {0.5569, 0.2667, 0.6784}, x = colorBtnOffset,           z = -0.87 - 0.4, tip = "Purple #8E44AD" },
-    { fn = "dicePlusYellow",   color = {0.6510, 0.5255, 0.0392}, x = colorBtnOffset + 0.35,     z = -0.87 - 0.4, tip = "Mustard #A6860A" },
-    { fn = "dicePlusTeal",     color = {0.9922, 0.8157, 0.0706}, x = colorBtnOffset + 0.35 * 2, z = -0.87 - 0.4, tip = "Yellow #FDD012" },
-    { fn = "dicePlusOrange",   color = {0.8000, 0.4196, 0.1176}, x = colorBtnOffset + 0.35 * 3, z = -0.87 - 0.4, tip = "Orange #CC6B1E" },
-    { fn = "dicePlusSlate",    color = {0.4392, 0.5020, 0.5647}, x = colorBtnOffset + 0.35 * 4, z = -0.87 - 0.4, tip = "Slate Gray #708090" },
-    { fn = "dicePlusSteel",    color = {0.2745, 0.5098, 0.7059}, x = colorBtnOffset + 0.35 * 5, z = -0.87 - 0.4, tip = "Steel Blue #4682B4" },
-    -- Row 2 (Z = -1.67)
-    { fn = "dicePlusBordeaux", color = {0.9922, 0.9137, 0.7490}, x = colorBtnOffset,           z = -0.87 - 0.8, tip = "Beige #FDE9BF" },
-    { fn = "dicePlusAzure",    color = {0.0784, 0.5804, 0.5373}, x = colorBtnOffset + 0.35,     z = -0.87 - 0.8, tip = "Turquoise #149489" },
-    { fn = "dicePlusLtBrown",  color = {0.6275, 0.4157, 0.2353}, x = colorBtnOffset + 0.35 * 2, z = -0.87 - 0.8, tip = "Light Brown #A06A3C" },
-    { fn = "dicePlusDkGold",   color = {0.7961, 0.2902, 0.5451}, x = colorBtnOffset + 0.35 * 3, z = -0.87 - 0.8, tip = "Pink #CB4A8B" },
-    { fn = "dicePlusOlive",    color = {0.4196, 0.5569, 0.1373}, x = colorBtnOffset + 0.35 * 4, z = -0.87 - 0.8, tip = "Olive #6B8E23" },
-    { fn = "dicePlusIndigo",   color = {0.3529, 0.3098, 0.8118}, x = colorBtnOffset + 0.35 * 5, z = -0.87 - 0.8, tip = "Indigo #5A4FCF" },
+    -- Row 1 (Z = -0.87 - colorBtnStep)
+    { fn = "dicePlusPurple",   color = {0.5569, 0.2667, 0.6784}, x = colorBtnOffset,           z = -0.87 - colorBtnStep, tip = "Purple #8E44AD" },
+    { fn = "dicePlusYellow",   color = {0.6510, 0.5255, 0.0392}, x = colorBtnOffset + colorBtnStep,     z = -0.87 - colorBtnStep, tip = "Mustard #A6860A" },
+    { fn = "dicePlusTeal",     color = {0.9922, 0.8157, 0.0706}, x = colorBtnOffset + colorBtnStep * 2, z = -0.87 - colorBtnStep, tip = "Yellow #FDD012" },
+    { fn = "dicePlusOrange",   color = {0.8000, 0.4196, 0.1176}, x = colorBtnOffset + colorBtnStep * 3, z = -0.87 - colorBtnStep, tip = "Orange #CC6B1E" },
+    { fn = "dicePlusSlate",    color = {0.4392, 0.5020, 0.5647}, x = colorBtnOffset + colorBtnStep * 4, z = -0.87 - colorBtnStep, tip = "Slate Gray #708090" },
+    { fn = "dicePlusSteel",    color = {0.2745, 0.5098, 0.7059}, x = colorBtnOffset + colorBtnStep * 5, z = -0.87 - colorBtnStep, tip = "Steel Blue #4682B4" },
+    -- Row 2 (Z = -0.87 - 2 * colorBtnStep)
+    { fn = "dicePlusBordeaux", color = {0.9922, 0.9137, 0.7490}, x = colorBtnOffset,           z = -0.87 - colorBtnStep * 2, tip = "Beige #FDE9BF" },
+    { fn = "dicePlusAzure",    color = {0.0784, 0.5804, 0.5373}, x = colorBtnOffset + colorBtnStep,     z = -0.87 - colorBtnStep * 2, tip = "Turquoise #149489" },
+    { fn = "dicePlusLtBrown",  color = {0.6275, 0.4157, 0.2353}, x = colorBtnOffset + colorBtnStep * 2, z = -0.87 - colorBtnStep * 2, tip = "Light Brown #A06A3C" },
+    { fn = "dicePlusDkGold",   color = {0.7961, 0.2902, 0.5451}, x = colorBtnOffset + colorBtnStep * 3, z = -0.87 - colorBtnStep * 2, tip = "Pink #CB4A8B" },
+    { fn = "dicePlusOlive",    color = {0.4196, 0.5569, 0.1373}, x = colorBtnOffset + colorBtnStep * 4, z = -0.87 - colorBtnStep * 2, tip = "Olive #6B8E23" },
+    { fn = "dicePlusIndigo",   color = {0.3529, 0.3098, 0.8118}, x = colorBtnOffset + colorBtnStep * 5, z = -0.87 - colorBtnStep * 2, tip = "Indigo #5A4FCF" },
 }
 
 -- Generate one click handler per swatch from the table above, so each colour is
@@ -226,8 +258,8 @@ end
 
 customDiceBtn={
     label="Custom Dice", click_function="customDice", function_owner=self,
-    position={colorBtnOffset+0.35*9, Yoffset ,-0.85}, rotation={0,0,0}, height=50, width=420,
-    font_size=60, color={1,1,1}, font_color={0,0,0}
+    position={6.35, Yoffset, -0.85}, rotation={0,0,0}, height=TOOLBAR_BTN_HEIGHT, width=toolbarWidth(0.79), scale=TOOLBAR_SCALE,
+    font_size=TOOLBAR_FONT, color={1,1,1}, font_color={0,0,0}
 }
 
 clearDiceBtnIncrement=0.28
@@ -1788,7 +1820,7 @@ function toggleDicePlus()
             self.createButton({
                 label = "", tooltip = c.tip, click_function = c.fn, function_owner = self,
                 position = {c.x, Yoffset, c.z}, rotation = {0, 0, 0},
-                height = colorBtnDimension, width = colorBtnDimension,
+                height = colorBtnDimension, width = colorBtnDimension, scale = TOOLBAR_SCALE,
                 font_size = 60, color = c.color, font_color = {0, 0, 0}
             })
         end
