@@ -13,6 +13,9 @@ How this file is used by the compiler (`compile.py --release`):
 To cut a release: add a new `## vX.Y.Z` section at the top with its bullets,
 then run `python3 compile.py --release`.
 
+## v1.14.0 
+- Started the process of migrating LCT to TTS v2.0 . The first update is aimed to fix some dice roller issues and to ensure most of xml elements work as intended. 
+
 ## v1.13.0
 - Quick and dirty update with some fixes and to add December 
 - Remember only pre-selected map packs are currently up to date.

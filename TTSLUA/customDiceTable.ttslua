@@ -836,37 +836,52 @@ local function isInBounds(p, b)
         and p.y > b.miny and p.y < b.maxy
 end
 
+-- ── Dice scan area ───────────────────────────────────────────────────────────
+-- Where this tray looks for its dice (Roll All, per-face reroll/delete, Clear
+-- Mat, sustained/lethal, revert snapshots and the result counter). Measured in
+-- WORLD units in the tray's OWN frame: origin = tray centre, +x = the counter /
+-- spawn side, -z = the table-centre side (where the 1s row is laid out). Blue
+-- is rotated 180, so the same numbers fit both trays.
+--
+-- This used to be derived from self.getBounds() minus fixed margins. TTS 2.0
+-- reports the tray as 51.34 x 7.50, much shallower than v14 did, so the old
+-- 2.9 margin on the table-centre side swallowed the 1s/2s result rows and the
+-- first spawn row ("dead zones"). Using the tray's own frame instead keeps the
+-- area fixed no matter how TTS measures the object.
+--   x: -25.67 .. 20.67  same as before (left edge, right edge minus 5)
+--   z: -3.75  .. 4.5    whole tray depth on the table-centre side (1s row at
+--                       -2.1, spawn rows from -1.1), a little past the player
+--                       edge (6s row at +3.1) so settling dice stay counted
+--   y: -0.2   .. 3.1    on the tray up to about 3 above it
+DICE_SCAN_AREA = { minX = -25.67, maxX = 20.67, minZ = -3.75, maxZ = 4.5, minY = -0.2, maxY = 3.1 }
+
+-- World position -> offset from the tray centre in the tray's frame (world units).
+local function trayFrameOffset(p)
+    local l = self.positionToLocal(p)
+    local sc = self.getScale()
+    return l.x * sc.x, l.y * sc.y, l.z * sc.z
+end
+
+-- `margin` (optional) grows the area on every side, e.g. to find dice that are
+-- NEAR the tray but outside the scan area.
+local function isInScanArea(p, margin)
+    margin = margin or 0
+    local a = DICE_SCAN_AREA
+    local x, y, z = trayFrameOffset(p)
+    return x > a.minX - margin and x < a.maxX + margin
+       and z > a.minZ - margin and z < a.maxZ + margin
+       and y > a.minY - margin and y < a.maxY + margin
+end
+
 -- Dice on this mat: settled (resting), not held, and outside the lethal zone.
 function getDice()
     local dice = {}
-    local b = self.getBounds()
-    local left  = b.center.x - b.size.x/2
-    local right = b.center.x + b.size.x/2
-    local back  = b.center.z - b.size.z/2
-    local front = b.center.z + b.size.z/2
-    local ybot  = b.center.y - b.size.y/2
-    local ytop  = b.center.y + b.size.y/2 + 3
-
-    if currentMat == "Red" then
-        right = right - 5
-        back  = back  + 2.9
-        front = front - 0.5
-    else
-        left  = left  + 5
-        back  = back  + 0.5
-        front = front - 2.9
-    end
-
     local lbound = getLethalZoneBounds()
 
     for _, o in ipairs(getAllObjects()) do
         if o.tag == "Dice" and o.resting and o.held_by_color == nil then
             local p = o.getPosition()
-            if p.x > left and p.x < right
-            and p.z > back and p.z < front
-            and p.y > ybot and p.y < ytop
-            and not isInBounds(p, lbound)
-            then
+            if isInScanArea(p) and not isInBounds(p, lbound) then
                 table.insert(dice, o)
             end
         end
@@ -1815,29 +1830,13 @@ function checkDice()
     end
     if not self.resting then return end
 
-    local b = self.getBounds()
-    local leftBound  = b.center.x - b.size.x/2
-    local rightBound = b.center.x + b.size.x/2
-    local lowerBound = b.center.z - b.size.z/2
-    local upperBound = b.center.z + b.size.z/2
-    if currentMat == "Red" then
-        rightBound = rightBound - 5
-        lowerBound = lowerBound + 2.9
-        upperBound = upperBound - 0.5
-    else
-        leftBound  = leftBound  + 5
-        lowerBound = lowerBound + 0.5
-        upperBound = upperBound - 2.9
-    end
-    local ylowerBound = b.center.y - b.size.y/2
-
+    -- Same tray-frame area as getDice (DICE_SCAN_AREA), so the counter can't
+    -- disagree with what Roll All / Clear Mat act on.
     local valueToCounter, valuesToSort, totaldice, diceSum = {}, {}, 0, 0
     for _, obj in pairs(getAllObjects()) do
         if obj.tag == 'Dice' and obj.resting then
             local p = obj.getPosition()
-            if p.x > leftBound and p.x < rightBound
-            and p.z > lowerBound and p.z < upperBound
-            and p.y > ylowerBound then
+            if isInScanArea(p) then
                 local v = obj.getValue()
                 if v then
                     if not valueToCounter[v] then
