@@ -14,7 +14,10 @@ To cut a release: add a new `## vX.Y.Z` section at the top with its bullets,
 then run `python3 compile.py --release`.
 
 ## v1.14.0 
+- Bug fix: Highlighted models no longer should throw erros after being deleted
+- Bug fixes: Roll all dice button was skipping some dice, now it works as intended 
 - Started the process of migrating LCT to TTS v2.0 . The first update is aimed to fix some dice roller issues and to ensure most of xml elements work as intended. 
+
 
 ## v1.13.0
 - Quick and dirty update with some fixes and to add December 

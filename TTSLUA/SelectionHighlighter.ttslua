@@ -109,8 +109,10 @@ function checkSelections()
 
     for guid, data in pairs(selectedObjects) do
         if not currentSelections[guid] then
-            local obj = data.object
-            if obj then
+            -- Re-resolve by GUID: a model deleted while selected leaves a stale
+            -- reference that is not nil, and TTS 2.0 throws on highlight calls to it.
+            local obj = getObjectFromGUID(guid)
+            if obj ~= nil then
                 if data.originalColor then
                     obj.highlightOn(data.originalColor)
                 else
@@ -126,8 +128,8 @@ end
 
 function clearAllHighlights()
     for guid, data in pairs(selectedObjects) do
-        local obj = data.object
-        if obj then
+        local obj = getObjectFromGUID(guid)   -- see checkSelections
+        if obj ~= nil then
             -- If it had an original color, restore it
             if data.originalColor then
                 obj.highlightOn(data.originalColor)

@@ -224,7 +224,7 @@ function buttonClick_selection(index, obj, move)
        theList = moveList
        if previousGuid ~= nil and previousGuid ~= selectedGuid then
          local prevObj = getObjectFromGUID(previousGuid)
-         prevObj.highlightOff()
+         if prevObj ~= nil then prevObj.highlightOff() end
          self.editButton({index=previousIndex, color=colorMove})
          theList[previousGuid] = nil
        end
